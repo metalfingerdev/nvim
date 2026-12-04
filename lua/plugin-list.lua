@@ -8,6 +8,8 @@ return {
     "nvim-telescope/telescope.nvim",
     { "ThePrimeagen/harpoon", branch = "harpoon2" },
     "ThePrimeagen/vim-be-good",
+    "MunifTanjim/nui.nvim",
+    "kawre/leetcode.nvim",
     "folke/tokyonight.nvim",
     "nvim-lualine/lualine.nvim",
     "brenoprata10/nvim-highlight-colors",
